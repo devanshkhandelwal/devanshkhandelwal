@@ -1,5 +1,5 @@
 <h1 align="center">Devansh Khandelwal</h1>
-<h3 align="center">Product & AI • CS @ Purdue</h3>
+<h3 align="center">Product & AI Eng • CS @ Purdue • Prev @ Adobe </h3>
 <p align="center">
   <a href="mailto:khanded@purdue.edu">khanded@purdue.edu</a>
 </p>       
